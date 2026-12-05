@@ -13,7 +13,7 @@ lalu menampilkan sisa token di OLED. Begitu sisa di bawah 5 kWh, buzzer
 berbunyi dan layar memberi peringatan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/AKF7O-UROZw
 
 ## Keamanan
 
